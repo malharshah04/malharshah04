@@ -5,7 +5,7 @@
 
 <img align="right" width="400" src="assets/code.svg" alt="Animated code about what I build">
 
-- 🛠️ I'm working on [Skillex](https://github.com/malharshah04/skillex-web) and the [Sevenfolds website](https://github.com/malharshah04/7folds)
+- 🛠️ I'm working on [Skillex](https://github.com/malharshah04/skillex-web) and [Rail Games](https://github.com/malharshah04/rail-games)
 
 - 💬 Ask me about **React, Next.js, Firebase and Python**
 
