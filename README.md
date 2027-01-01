@@ -106,6 +106,11 @@ Designed and built by me. Each one has its own look, and they are all on [my web
     <td>JavaScript, C#, C++</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/malharshah04/chess-kingdoms"><b>Chess Kingdoms</b></a></td>
+    <td>Conquer a map of medieval India where every battle is a chess puzzle or a short game against a ruler. In English and Hindi. <a href="https://malharshah04.github.io/chess-kingdoms/">Play</a></td>
+    <td>JavaScript, HTML, CSS</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/malharshah04/store-management-python"><b>Store Management</b></a></td>
     <td>A shop counter in the browser: products ride the belt past the scanner while the bill prints.</td>
     <td>Python, SQLite, JavaScript</td>
