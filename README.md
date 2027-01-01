@@ -22,6 +22,9 @@
 ### Connect with me 🤝
 
 <p>
+  <a href="https://www.linkedin.com/in/shahmalhar/"><img src="assets/icons/linkedin.svg" height="40" alt="LinkedIn" title="LinkedIn"></a>
+  <a href="https://www.instagram.com/malharshah__/"><img src="assets/icons/instagram.svg" height="40" alt="Instagram" title="Instagram"></a>
+  <a href="https://www.youtube.com/@youthoob10"><img src="assets/icons/youtube.svg" height="40" alt="YouTube" title="YouTube"></a>
   <a href="mailto:shahmalhar3@gmail.com"><img src="assets/icons/gmail.svg" height="40" alt="Email me" title="Email me"></a>
   <a href="https://leetcode.com/u/malharshah/"><img src="assets/icons/leetcode.svg" height="40" alt="LeetCode" title="LeetCode"></a>
   <a href="https://tryhackme.com/p/shahmalhar3"><img src="assets/icons/tryhackme.svg" height="40" alt="TryHackMe" title="TryHackMe"></a>
