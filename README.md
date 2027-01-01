@@ -126,6 +126,11 @@ Designed and built by me. Each one has its own look, and they are all on [my web
     <td>JavaScript, Three.js, Cloudflare Workers</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/malharshah04/city-twin"><b>City Twin</b></a></td>
+    <td>The real Mumbai in 3D with its traffic, from Churchgate to Virar. Close roads, draw metro lines, or fix the jams on a budget. In English and Hindi. <a href="https://malharshah04.github.io/city-twin/">Play</a></td>
+    <td>JavaScript, Three.js, Python</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/malharshah04/store-management-python"><b>Store Management</b></a></td>
     <td>A shop counter in the browser: products ride the belt past the scanner while the bill prints.</td>
     <td>Python, SQLite, JavaScript</td>
