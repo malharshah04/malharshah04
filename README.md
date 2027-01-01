@@ -67,6 +67,8 @@
 
 ### Projects 🚉
 
+Designed and built by me. Each one has its own look, and they are all on [my website](https://malharshah.vercel.app).
+
 <table>
   <tr>
     <th align="left">Project</th>
@@ -75,17 +77,17 @@
   </tr>
   <tr>
     <td><a href="https://github.com/malharshah04/skillex-web"><b>Skillex</b></a></td>
-    <td>Trade skills with people nearby: matches on a map, chat rooms, posts and short courses. <a href="https://semester-6-project-frontend.vercel.app">Open it</a></td>
+    <td>Trade lessons instead of paying for them: swipe through people nearby, lock in a trade, then chat or call in the browser. <a href="https://semester-6-project-frontend.vercel.app">Open it</a></td>
     <td>React, Express, Firebase</td>
   </tr>
   <tr>
     <td><a href="https://github.com/malharshah04/cybersentinel-ai"><b>CyberSentinel AI</b></a></td>
-    <td>Checks links for phishing and network traffic for attacks, and explains the results.</td>
-    <td>TypeScript, Python, scikit-learn</td>
+    <td>An airport X-ray for links: send one through and see what is inside. It also spots attacks in network traffic.</td>
+    <td>Next.js, NestJS, Python, scikit-learn</td>
   </tr>
   <tr>
     <td><a href="https://github.com/malharshah04/smart-parking-app"><b>Smart Parking</b></a></td>
-    <td>Find and book a parking spot in Mumbai. A real sensor updates the live map.</td>
+    <td>A car park seen from above: drag your car into a free bay and take the ticket. A real sensor can watch a bay.</td>
     <td>Next.js, Firebase, ESP32</td>
   </tr>
   <tr>
@@ -95,13 +97,28 @@
   </tr>
   <tr>
     <td><a href="https://github.com/malharshah04/student-performance-predictor"><b>Student Performance Predictor</b></a></td>
-    <td>Predicts a student's final maths result from study habits and background.</td>
-    <td>Python, scikit-learn, Streamlit</td>
+    <td>Shade an exam answer sheet and 200 decision trees vote on the maths result.</td>
+    <td>Python, scikit-learn, JavaScript</td>
   </tr>
   <tr>
     <td><a href="https://github.com/malharshah04/rail-games"><b>Rail Games</b></a></td>
-    <td>Four browser train games on one page, modified from open-source games credited in the repository. <a href="https://malharshah04.github.io/rail-games/">Play</a></td>
+    <td>Four train games behind a toy railway you can drive: two of my own, and my versions of two open-source games. <a href="https://malharshah04.github.io/rail-games/">Play</a></td>
     <td>JavaScript, C#, C++</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/malharshah04/store-management-python"><b>Store Management</b></a></td>
+    <td>A shop counter in the browser: products ride the belt past the scanner while the bill prints.</td>
+    <td>Python, SQLite, JavaScript</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/malharshah04/library-management-c"><b>Library in C</b></a></td>
+    <td>A library built from data structures. The C code runs in the browser and you watch every step.</td>
+    <td>C, WebAssembly</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/malharshah04/smart-parking-hardware"><b>Parking Board</b></a></td>
+    <td>A circuit board that watches four parking bays, with a page that runs its real code.</td>
+    <td>KiCad, Arduino, C++</td>
   </tr>
 </table>
 
@@ -111,4 +128,4 @@
 
 ---
 
-<p align="center">Made with love ❤️ by Malhar Shah<br><sub>Tool icons from <a href="https://github.com/tandpfun/skill-icons">skill-icons</a> (MIT) and <a href="https://simpleicons.org">Simple Icons</a></sub></p>
+<p align="center">Designed, built and made with love ❤️ by Malhar Shah<br><sub>Tool icons from <a href="https://github.com/tandpfun/skill-icons">skill-icons</a> (MIT) and <a href="https://simpleicons.org">Simple Icons</a></sub></p>
