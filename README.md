@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Malhar Shah. Software, code and design. A metro map whose stations are my projects.">
+<a href="https://malharshah.vercel.app"><img src="assets/banner.svg" width="100%" alt="Malhar Shah. Software, code and design. A metro map whose stations are my projects."></a>
 
 <h1 align="center">Hi 👋, I'm Malhar Shah</h1>
 <h3 align="center">I build web apps, computer vision projects and hardware from Mumbai, India</h3>
@@ -14,6 +14,8 @@
 - 🔌 I also design **circuits and sensors**, like my [parking monitor](https://github.com/malharshah04/smart-parking-hardware)
 
 - 🎓 **Dwarkadas J. Sanghvi College of Engineering**, Mumbai
+
+- 🌐 See my website: **[malharshah.vercel.app](https://malharshah.vercel.app)**
 
 - 📫 Reach me at **shahmalhar3@gmail.com**
 
