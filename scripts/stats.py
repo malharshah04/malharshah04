@@ -6,22 +6,34 @@ from html import escape
 
 USER = os.environ.get("PROFILE_USER", "malharshah04")
 SKIP = {"Jupyter Notebook", "METAFONT", "Hack", "Batchfile", "CMake", "Shell", "Less"}
-QUERY = """query($u: String!) { user(login: $u) {
+QUERY = """query($u: String!, $id: ID) { user(login: $u) {
   repositories(first: 100, privacy: PUBLIC, ownerAffiliations: OWNER, isFork: false) { totalCount
-    nodes { stargazerCount languages(first: 20) { nodes { name color } } } }
+    nodes { stargazerCount
+      defaultBranchRef { target { ... on Commit { history(author: {id: $id}) { totalCount } } } }
+      languages(first: 20) { nodes { name color } } } }
   contributionsCollection { contributionCalendar { totalContributions
     weeks { contributionDays { date contributionCount } } } } } }"""
 
 
-def fetch():
+def ask(query, **variables):
     request = urllib.request.Request(
         "https://api.github.com/graphql",
-        json.dumps({"query": QUERY, "variables": {"u": USER}}).encode(),
+        json.dumps({"query": query, "variables": variables}).encode(),
         {"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}"})
     answer = json.load(urllib.request.urlopen(request, timeout=30))
     if answer.get("errors"):
         sys.exit(answer["errors"])
     return answer["data"]["user"]
+
+
+def fetch():
+    me = ask("query($u: String!) { user(login: $u) { id } }", u=USER)["id"]
+    return ask(QUERY, u=USER, id=me)
+
+
+def commits(repo):
+    branch = repo.get("defaultBranchRef")
+    return branch["target"]["history"]["totalCount"] if branch else 0
 
 
 def streaks(days):
@@ -45,9 +57,14 @@ def draw(user):
     days = [d for w in calendar["weeks"] for d in w["contributionDays"] if d["date"] <= str(date.today())]
     current, longest = streaks(days)
     plural = lambda n: f"{n} day" + ("" if n == 1 else "s")
-    facts = [("Contributions this past year", f"{calendar['totalContributions']:,}"),
-             ("Current streak", plural(current)), ("Longest streak this past year", plural(longest)),
-             ("Public repositories", str(repos["totalCount"])),
+    used = {l["name"] for r in repos["nodes"] for l in r["languages"]["nodes"]} - SKIP
+    if calendar["totalContributions"]:
+        first = [("Contributions this past year", f"{calendar['totalContributions']:,}"),
+                 ("Current streak", plural(current)), ("Longest streak this past year", plural(longest))]
+    else:  # GitHub reports 0 when the profile hides its activity.
+        first = [("Commits in public repositories", f"{sum(map(commits, repos['nodes'])):,}"),
+                 ("Languages used", str(len(used)))]
+    facts = first + [("Public repositories", str(repos["totalCount"])),
              ("Stars", str(sum(r["stargazerCount"] for r in repos["nodes"])))]
     count, colour = Counter(), {}
     for repo in repos["nodes"]:
