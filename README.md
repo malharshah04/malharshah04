@@ -15,7 +15,17 @@
 
 - 🎓 **Dwarkadas J. Sanghvi College of Engineering**, Mumbai
 
+- 📫 Reach me at **shahmalhar3@gmail.com**
+
 <br clear="both">
+
+### Connect with me 🤝
+
+<p>
+  <a href="mailto:shahmalhar3@gmail.com"><img src="assets/icons/gmail.svg" height="40" alt="Email me" title="Email me"></a>
+  <a href="https://leetcode.com/u/malharshah/"><img src="assets/icons/leetcode.svg" height="40" alt="LeetCode" title="LeetCode"></a>
+  <a href="https://tryhackme.com/p/shahmalhar3"><img src="assets/icons/tryhackme.svg" height="40" alt="TryHackMe" title="TryHackMe"></a>
+</p>
 
 ### Languages and tools I use 👨🏻‍💻
 
@@ -96,4 +106,4 @@
 
 ---
 
-<p align="center">Made with love ❤️ by Malhar Shah<br><sub>Tool icons from <a href="https://github.com/tandpfun/skill-icons">skill-icons</a> (MIT)</sub></p>
+<p align="center">Made with love ❤️ by Malhar Shah<br><sub>Tool icons from <a href="https://github.com/tandpfun/skill-icons">skill-icons</a> (MIT) and <a href="https://simpleicons.org">Simple Icons</a></sub></p>
