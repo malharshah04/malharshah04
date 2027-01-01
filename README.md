@@ -106,6 +106,11 @@ Designed and built by me. Each one has its own look, and they are all on [my web
     <td>JavaScript, C#, C++</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/malharshah04/heist-hack-the-city"><b>Heist: Hack the City</b></a></td>
+    <td>A heist for two: one sneaks in 3D while the other hacks a made-up network from a laptop. Play with a friend or an AI partner. <a href="https://malharshah04.github.io/heist-hack-the-city/">Play</a></td>
+    <td>JavaScript, Three.js, WebRTC</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/malharshah04/chess-kingdoms"><b>Chess Kingdoms</b></a></td>
     <td>Conquer a map of medieval India where every battle is a chess puzzle or a short game against a ruler. In English and Hindi. <a href="https://malharshah04.github.io/chess-kingdoms/">Play</a></td>
     <td>JavaScript, HTML, CSS</td>
