@@ -123,7 +123,7 @@ Designed and built by me. Each one has its own look, and they are all on [my web
   <tr>
     <td><a href="https://github.com/malharshah04/mumbai-local-tycoon"><b>Mumbai Local Tycoon</b></a></td>
     <td>Run four of Mumbai's local train lines in 3D, then drive, guard and repair them yourself. In English, Hindi and Marathi. <a href="https://malharshah04.github.io/mumbai-local-tycoon/">Play</a></td>
-    <td>JavaScript, Three.js, Python</td>
+    <td>JavaScript, Three.js, Cloudflare Workers</td>
   </tr>
   <tr>
     <td><a href="https://github.com/malharshah04/store-management-python"><b>Store Management</b></a></td>
