@@ -133,6 +133,11 @@ Designed and built by me. Each one has its own look, and they are all on [my web
     <td>JavaScript, Three.js, Python</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/malharshah04/rang-photo-studio"><b>Rang Photo Studio</b></a></td>
+    <td>A photo editor that is also a game: layers, brushes, AI that stays on your device, and 30 levels that each teach a tool. In English and Hindi. <a href="https://malharshah04.github.io/rang-photo-studio/">Open it</a></td>
+    <td>Rust, WebAssembly, JavaScript, Cloudflare Workers</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/malharshah04/store-management-python"><b>Store Management</b></a></td>
     <td>A shop counter in the browser: products ride the belt past the scanner while the bill prints.</td>
     <td>Python, SQLite, JavaScript</td>
