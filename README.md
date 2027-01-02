@@ -1,13 +1,18 @@
 <a href="https://malharshah.vercel.app"><img src="assets/banner.svg" width="100%" alt="Malhar Shah. Software, code and design. A metro map of my projects, with a train that stops at each one. Opens my website."></a>
 
-<p align="center"><img src="assets/malhar.png" width="180" alt="Malhar Shah, with curly black hair and glasses"></p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/malhar-dark.webp"><img align="right" src="assets/malhar-light.webp" width="210" alt="Malhar Shah, with curly black hair and glasses"></picture>
 
-<h1 align="center">Hi 👋, I'm Malhar Shah</h1>
-<h3 align="center">I build web apps, computer vision projects and hardware from Mumbai, India</h3>
+# Hi 👋, I'm Malhar Shah
+
+### I build web apps and games, teach computers to see, and wire up hardware. From Mumbai, India.
+
+<br clear="both">
 
 <img align="right" width="400" src="assets/code.svg" alt="Animated code about what I build">
 
-- 🛠️ I built [Skillex](https://github.com/malharshah04/skillex-web) and [Rail Games](https://github.com/malharshah04/rail-games)
+- 🤖 My biggest project is [Jarvis](https://github.com/malharshah04/jarvis), an assistant that talks and works on my PC
+
+- 🛠️ I also built [Skillex](https://github.com/malharshah04/skillex-web), [Rail Games](https://github.com/malharshah04/rail-games) and [City Twin](https://github.com/malharshah04/city-twin)
 
 - 💬 Ask me about **React, Next.js, Firebase and Python**
 
@@ -39,31 +44,31 @@
 <table align="center">
   <tr>
     <td><b>Languages</b></td>
-    <td><img src="assets/icons/python.svg" height="40" alt="Python" title="Python"> <img src="assets/icons/javascript.svg" height="40" alt="JavaScript" title="JavaScript"> <img src="assets/icons/typescript.svg" height="40" alt="TypeScript" title="TypeScript"> <img src="assets/icons/java.svg" height="40" alt="Java" title="Java"> <img src="assets/icons/c.svg" height="40" alt="C" title="C"> <img src="assets/icons/cpp.svg" height="40" alt="C++" title="C++"> <img src="assets/icons/csharp.svg" height="40" alt="C#" title="C#"> <img src="assets/icons/rust.svg" height="40" alt="Rust" title="Rust"> <img src="assets/icons/go.svg" height="40" alt="Go" title="Go"> <img src="assets/icons/php.svg" height="40" alt="PHP" title="PHP"></td>
+    <td><img src="assets/icons/python.svg" height="40" alt="Python" title="Python"> <img src="assets/icons/javascript.svg" height="40" alt="JavaScript" title="JavaScript"> <img src="assets/icons/typescript.svg" height="40" alt="TypeScript" title="TypeScript"> <img src="assets/icons/java.svg" height="40" alt="Java" title="Java"> <img src="assets/icons/c.svg" height="40" alt="C" title="C"> <img src="assets/icons/cpp.svg" height="40" alt="C++" title="C++"> <img src="assets/icons/csharp.svg" height="40" alt="C#" title="C#"> <img src="assets/icons/rust.svg" height="40" alt="Rust" title="Rust"> <img src="assets/icons/go.svg" height="40" alt="Go" title="Go"> <img src="assets/icons/php.svg" height="40" alt="PHP" title="PHP"> <img src="assets/icons/tradingview.svg" height="40" alt="Pine Script" title="Pine Script"> <img src="assets/icons/bash.svg" height="40" alt="Bash" title="Bash"> <img src="assets/icons/powershell.svg" height="40" alt="PowerShell" title="PowerShell"></td>
   </tr>
   <tr>
     <td><b>Frontend</b></td>
-    <td><img src="assets/icons/react.svg" height="40" alt="React" title="React"> <img src="assets/icons/nextjs.svg" height="40" alt="Next.js" title="Next.js"> <img src="assets/icons/threejs.svg" height="40" alt="Three.js" title="Three.js"> <img src="assets/icons/webgl.svg" height="40" alt="WebGL" title="WebGL"> <img src="assets/icons/webassembly.svg" height="40" alt="WebAssembly" title="WebAssembly"> <img src="assets/icons/dotnet.svg" height="40" alt="Blazor (.NET)" title="Blazor (.NET)"> <img src="assets/icons/tailwindcss.svg" height="40" alt="Tailwind CSS" title="Tailwind CSS"> <img src="assets/icons/vite.svg" height="40" alt="Vite" title="Vite"> <img src="assets/icons/html.svg" height="40" alt="HTML" title="HTML"> <img src="assets/icons/css.svg" height="40" alt="CSS" title="CSS"></td>
+    <td><img src="assets/icons/react.svg" height="40" alt="React" title="React"> <img src="assets/icons/nextjs.svg" height="40" alt="Next.js" title="Next.js"> <img src="assets/icons/threejs.svg" height="40" alt="Three.js" title="Three.js"> <img src="assets/icons/webgl.svg" height="40" alt="WebGL" title="WebGL"> <img src="assets/icons/webassembly.svg" height="40" alt="WebAssembly" title="WebAssembly"> <img src="assets/icons/dotnet.svg" height="40" alt="Blazor (.NET)" title="Blazor (.NET)"> <img src="assets/icons/tailwindcss.svg" height="40" alt="Tailwind CSS" title="Tailwind CSS"> <img src="assets/icons/vite.svg" height="40" alt="Vite" title="Vite"> <img src="assets/icons/leaflet.svg" height="40" alt="Leaflet" title="Leaflet"> <img src="assets/icons/html.svg" height="40" alt="HTML" title="HTML"> <img src="assets/icons/css.svg" height="40" alt="CSS" title="CSS"></td>
   </tr>
   <tr>
     <td><b>Backend</b></td>
-    <td><img src="assets/icons/nodejs.svg" height="40" alt="Node.js" title="Node.js"> <img src="assets/icons/expressjs.svg" height="40" alt="Express" title="Express"> <img src="assets/icons/nestjs.svg" height="40" alt="NestJS" title="NestJS"> <img src="assets/icons/flask.svg" height="40" alt="Flask" title="Flask"> <img src="assets/icons/cloudflareworkers.svg" height="40" alt="Cloudflare Workers" title="Cloudflare Workers"> <img src="assets/icons/webrtc.svg" height="40" alt="WebRTC" title="WebRTC"></td>
+    <td><img src="assets/icons/nodejs.svg" height="40" alt="Node.js" title="Node.js"> <img src="assets/icons/expressjs.svg" height="40" alt="Express" title="Express"> <img src="assets/icons/nestjs.svg" height="40" alt="NestJS" title="NestJS"> <img src="assets/icons/flask.svg" height="40" alt="Flask" title="Flask"> <img src="assets/icons/fastapi.svg" height="40" alt="FastAPI" title="FastAPI"> <img src="assets/icons/cloudflareworkers.svg" height="40" alt="Cloudflare Workers" title="Cloudflare Workers"> <img src="assets/icons/socketdotio.svg" height="40" alt="Socket.IO" title="Socket.IO"> <img src="assets/icons/webrtc.svg" height="40" alt="WebRTC" title="WebRTC"></td>
   </tr>
   <tr>
     <td><b>Databases</b></td>
-    <td><img src="assets/icons/firebase.svg" height="40" alt="Firebase" title="Firebase"> <img src="assets/icons/mysql.svg" height="40" alt="MySQL" title="MySQL"> <img src="assets/icons/sqlite.svg" height="40" alt="SQLite" title="SQLite"></td>
+    <td><img src="assets/icons/firebase.svg" height="40" alt="Firebase" title="Firebase"> <img src="assets/icons/mysql.svg" height="40" alt="MySQL" title="MySQL"> <img src="assets/icons/sqlite.svg" height="40" alt="SQLite" title="SQLite"> <img src="assets/icons/mongodb.svg" height="40" alt="MongoDB" title="MongoDB"></td>
   </tr>
   <tr>
-    <td><b>AI and vision</b></td>
-    <td><img src="assets/icons/scikitlearn.svg" height="40" alt="scikit-learn" title="scikit-learn"> <img src="assets/icons/opencv.svg" height="40" alt="OpenCV" title="OpenCV"> <img src="assets/icons/pandas.svg" height="40" alt="pandas" title="pandas"></td>
+    <td><b>AI and data</b></td>
+    <td><img src="assets/icons/scikitlearn.svg" height="40" alt="scikit-learn" title="scikit-learn"> <img src="assets/icons/opencv.svg" height="40" alt="OpenCV" title="OpenCV"> <img src="assets/icons/tesseract.svg" height="40" alt="Tesseract OCR" title="Tesseract OCR"> <img src="assets/icons/yolo.svg" height="40" alt="YOLO" title="YOLO"> <img src="assets/icons/onnx.svg" height="40" alt="ONNX Runtime" title="ONNX Runtime"> <img src="assets/icons/mediapipe.svg" height="40" alt="MediaPipe" title="MediaPipe"> <img src="assets/icons/numpy.svg" height="40" alt="NumPy" title="NumPy"> <img src="assets/icons/pandas.svg" height="40" alt="pandas" title="pandas"> <img src="assets/icons/jupyter.svg" height="40" alt="Jupyter" title="Jupyter"> <img src="assets/icons/plotly.svg" height="40" alt="Plotly" title="Plotly"> <img src="assets/icons/streamlit.svg" height="40" alt="Streamlit" title="Streamlit"></td>
   </tr>
   <tr>
-    <td><b>Hardware</b></td>
-    <td><img src="assets/icons/arduino.svg" height="40" alt="Arduino and ESP32" title="Arduino and ESP32"> <img src="assets/icons/kicad.svg" height="40" alt="KiCad" title="KiCad"></td>
+    <td><b>Apps and hardware</b></td>
+    <td><img src="assets/icons/android.svg" height="40" alt="Android" title="Android"> <img src="assets/icons/unity.svg" height="40" alt="Unity" title="Unity"> <img src="assets/icons/arduino.svg" height="40" alt="Arduino and ESP32" title="Arduino and ESP32"> <img src="assets/icons/kicad.svg" height="40" alt="KiCad" title="KiCad"> <img src="assets/icons/cisco.svg" height="40" alt="Cisco Packet Tracer" title="Cisco Packet Tracer"></td>
   </tr>
   <tr>
     <td><b>Tools</b></td>
-    <td><img src="assets/icons/git.svg" height="40" alt="Git" title="Git"> <img src="assets/icons/github.svg" height="40" alt="GitHub" title="GitHub"> <img src="assets/icons/vercel.svg" height="40" alt="Vercel" title="Vercel"></td>
+    <td><img src="assets/icons/git.svg" height="40" alt="Git" title="Git"> <img src="assets/icons/github.svg" height="40" alt="GitHub" title="GitHub"> <img src="assets/icons/vercel.svg" height="40" alt="Vercel" title="Vercel"> <img src="assets/icons/docker.svg" height="40" alt="Docker" title="Docker"> <img src="assets/icons/cmake.svg" height="40" alt="CMake" title="CMake"></td>
   </tr>
 </table>
 
