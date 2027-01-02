@@ -143,6 +143,11 @@ Designed and built by me. Each one has its own look, and they are all on [my web
     <td>C#, Blazor WebAssembly, Cloudflare Workers</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/malharshah04/taal-studio"><b>Taal Studio</b></a></td>
+    <td>Make full songs with Indian and western instruments, all synthesised in code. With ragas, an AI partner, a rhythm game and jamming by link. In English and Hindi. <a href="https://malharshah04.github.io/taal-studio/">Play</a></td>
+    <td>Go, WebAssembly, Cloudflare Workers</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/malharshah04/store-management-python"><b>Store Management</b></a></td>
     <td>A shop counter in the browser: products ride the belt past the scanner while the bill prints.</td>
     <td>Python, SQLite, JavaScript</td>
