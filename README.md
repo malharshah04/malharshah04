@@ -1,4 +1,4 @@
-<a href="https://malharshah.vercel.app"><img src="assets/banner.svg" width="100%" alt="Malhar Shah. Software, code and design. A metro map whose stations are my projects."></a>
+<a href="https://malharshah.vercel.app"><img src="assets/banner.svg" width="100%" alt="Malhar Shah. Software, code and design. A metro map of my projects, with a train that stops at each one. Opens my website."></a>
 
 <p align="center"><img src="assets/malhar.png" width="180" alt="Malhar Shah, with curly black hair and glasses"></p>
 
@@ -39,15 +39,15 @@
 <table align="center">
   <tr>
     <td><b>Languages</b></td>
-    <td><img src="assets/icons/python.svg" height="40" alt="Python" title="Python"> <img src="assets/icons/javascript.svg" height="40" alt="JavaScript" title="JavaScript"> <img src="assets/icons/typescript.svg" height="40" alt="TypeScript" title="TypeScript"> <img src="assets/icons/java.svg" height="40" alt="Java" title="Java"> <img src="assets/icons/c.svg" height="40" alt="C" title="C"> <img src="assets/icons/cpp.svg" height="40" alt="C++" title="C++"> <img src="assets/icons/php.svg" height="40" alt="PHP" title="PHP"></td>
+    <td><img src="assets/icons/python.svg" height="40" alt="Python" title="Python"> <img src="assets/icons/javascript.svg" height="40" alt="JavaScript" title="JavaScript"> <img src="assets/icons/typescript.svg" height="40" alt="TypeScript" title="TypeScript"> <img src="assets/icons/java.svg" height="40" alt="Java" title="Java"> <img src="assets/icons/c.svg" height="40" alt="C" title="C"> <img src="assets/icons/cpp.svg" height="40" alt="C++" title="C++"> <img src="assets/icons/csharp.svg" height="40" alt="C#" title="C#"> <img src="assets/icons/rust.svg" height="40" alt="Rust" title="Rust"> <img src="assets/icons/go.svg" height="40" alt="Go" title="Go"> <img src="assets/icons/php.svg" height="40" alt="PHP" title="PHP"></td>
   </tr>
   <tr>
     <td><b>Frontend</b></td>
-    <td><img src="assets/icons/react.svg" height="40" alt="React" title="React"> <img src="assets/icons/nextjs.svg" height="40" alt="Next.js" title="Next.js"> <img src="assets/icons/tailwindcss.svg" height="40" alt="Tailwind CSS" title="Tailwind CSS"> <img src="assets/icons/html.svg" height="40" alt="HTML" title="HTML"> <img src="assets/icons/css.svg" height="40" alt="CSS" title="CSS"></td>
+    <td><img src="assets/icons/react.svg" height="40" alt="React" title="React"> <img src="assets/icons/nextjs.svg" height="40" alt="Next.js" title="Next.js"> <img src="assets/icons/threejs.svg" height="40" alt="Three.js" title="Three.js"> <img src="assets/icons/webgl.svg" height="40" alt="WebGL" title="WebGL"> <img src="assets/icons/webassembly.svg" height="40" alt="WebAssembly" title="WebAssembly"> <img src="assets/icons/dotnet.svg" height="40" alt="Blazor (.NET)" title="Blazor (.NET)"> <img src="assets/icons/tailwindcss.svg" height="40" alt="Tailwind CSS" title="Tailwind CSS"> <img src="assets/icons/vite.svg" height="40" alt="Vite" title="Vite"> <img src="assets/icons/html.svg" height="40" alt="HTML" title="HTML"> <img src="assets/icons/css.svg" height="40" alt="CSS" title="CSS"></td>
   </tr>
   <tr>
     <td><b>Backend</b></td>
-    <td><img src="assets/icons/nodejs.svg" height="40" alt="Node.js" title="Node.js"> <img src="assets/icons/expressjs.svg" height="40" alt="Express" title="Express"></td>
+    <td><img src="assets/icons/nodejs.svg" height="40" alt="Node.js" title="Node.js"> <img src="assets/icons/expressjs.svg" height="40" alt="Express" title="Express"> <img src="assets/icons/nestjs.svg" height="40" alt="NestJS" title="NestJS"> <img src="assets/icons/flask.svg" height="40" alt="Flask" title="Flask"> <img src="assets/icons/cloudflareworkers.svg" height="40" alt="Cloudflare Workers" title="Cloudflare Workers"> <img src="assets/icons/webrtc.svg" height="40" alt="WebRTC" title="WebRTC"></td>
   </tr>
   <tr>
     <td><b>Databases</b></td>
@@ -55,11 +55,11 @@
   </tr>
   <tr>
     <td><b>AI and vision</b></td>
-    <td><img src="assets/icons/scikitlearn.svg" height="40" alt="scikit-learn" title="scikit-learn"> <img src="assets/icons/opencv.svg" height="40" alt="OpenCV" title="OpenCV"></td>
+    <td><img src="assets/icons/scikitlearn.svg" height="40" alt="scikit-learn" title="scikit-learn"> <img src="assets/icons/opencv.svg" height="40" alt="OpenCV" title="OpenCV"> <img src="assets/icons/pandas.svg" height="40" alt="pandas" title="pandas"></td>
   </tr>
   <tr>
     <td><b>Hardware</b></td>
-    <td><img src="assets/icons/arduino.svg" height="40" alt="Arduino and ESP32" title="Arduino and ESP32"></td>
+    <td><img src="assets/icons/arduino.svg" height="40" alt="Arduino and ESP32" title="Arduino and ESP32"> <img src="assets/icons/kicad.svg" height="40" alt="KiCad" title="KiCad"></td>
   </tr>
   <tr>
     <td><b>Tools</b></td>
