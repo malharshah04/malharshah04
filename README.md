@@ -78,6 +78,11 @@ Designed and built by me. Each one has its own look, and they are all on [my web
     <th align="left">Built with</th>
   </tr>
   <tr>
+    <td><a href="https://github.com/malharshah04/jarvis"><b>Jarvis</b></a></td>
+    <td>A personal assistant like Iron Man's, in an Android app and a browser app. It talks in English and Hindi, works on a Windows PC from any network, and asks before anything risky. <a href="https://jarvis.shahmalhar3.workers.dev/">Open it</a></td>
+    <td>JavaScript, Python, Java, Cloudflare Workers, SQLite</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/malharshah04/skillex-web"><b>Skillex</b></a></td>
     <td>Trade lessons instead of paying for them: swipe through people nearby, lock in a trade, then chat or call in the browser. <a href="https://semester-6-project-frontend.vercel.app">Open it</a></td>
     <td>React, Express, Firebase</td>
