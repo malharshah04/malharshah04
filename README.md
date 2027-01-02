@@ -138,6 +138,11 @@ Designed and built by me. Each one has its own look, and they are all on [my web
     <td>Rust, WebAssembly, JavaScript, Cloudflare Workers</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/malharshah04/cube-coach"><b>Cube Coach</b></a></td>
+    <td>Learn, solve, race and design puzzle cubes in 3D. It explains every step, and it can solve the cube in your hand. In English and Hindi. <a href="https://malharshah04.github.io/cube-coach/">Play</a></td>
+    <td>C#, Blazor WebAssembly, Cloudflare Workers</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/malharshah04/store-management-python"><b>Store Management</b></a></td>
     <td>A shop counter in the browser: products ride the belt past the scanner while the bill prints.</td>
     <td>Python, SQLite, JavaScript</td>
