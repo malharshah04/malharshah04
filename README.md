@@ -133,6 +133,11 @@ Designed and built by me. Each one has its own look, and they are all on [my web
     <td>JavaScript, Three.js, Cloudflare Workers, SQLite</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/malharshah04/platform-pilot"><b>Platform Pilot</b></a></td>
+    <td>Run a busy Mumbai railway station: give every train a platform before two of them meet. 54 shifts at 18 stations, monsoon floods and festival crowds, a 3D driver's view, and games with a friend by link. Announcements in Marathi, Hindi and English, and an Android app. <a href="https://malharshah04.github.io/platform-pilot/">Open it</a></td>
+    <td>JavaScript, Three.js, Cloudflare Workers, SQLite, Android</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/malharshah04/city-twin"><b>City Twin</b></a></td>
     <td>The real Mumbai in 3D, from Churchgate to Virar, with its traffic. Close a road, draw a metro line, start the monsoon or clear the way for an ambulance, then see what it does to the whole city. Eight levels, in English and Hindi. <a href="https://malharshah04.github.io/city-twin/">Open it</a></td>
     <td>JavaScript, Three.js, Python, Overture Maps</td>
