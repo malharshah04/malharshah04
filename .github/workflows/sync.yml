@@ -1,0 +1,37 @@
+name: Copy my website
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *" # every 15 minutes, when GitHub has room
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: sync
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          path: profile
+      - uses: actions/checkout@v7
+        with:
+          repository: malharshah04/portfolio
+          path: portfolio
+      - name: See if the website changed
+        id: site
+        run: |
+          now=$(git -C portfolio rev-parse HEAD)
+          echo "now=$now" >> "$GITHUB_OUTPUT"
+          [ "$now" = "$(cat profile/assets/website-version.txt)" ] || echo "changed=yes" >> "$GITHUB_OUTPUT"
+      - name: Copy it
+        if: steps.site.outputs.changed
+        working-directory: profile
+        run: |
+          pip install --quiet fonttools brotli pillow
+          python scripts/sync.py ../portfolio
+          echo "${{ steps.site.outputs.now }}" > assets/website-version.txt
+          git config user.name "Malhar Shah"
+          git config user.email "155543276+malharshah04@users.noreply.github.com"
+          git add -A
+          git commit -qm "Update from my website"
+          git push -q

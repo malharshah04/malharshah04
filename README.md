@@ -4,7 +4,9 @@
 
 # Hi 👋, I'm Malhar Shah
 
+<!-- headline -->
 ### I build web apps and games, teach computers to see, and wire up hardware. From Mumbai, India.
+<!-- /headline -->
 
 <br clear="both">
 
@@ -45,22 +47,19 @@
 
 ### Languages and tools I use 👨🏻‍💻
 
+<!-- tools -->
 <table align="center">
   <tr>
     <td><b>Languages</b></td>
     <td><img src="assets/icons/python.svg" height="40" alt="Python" title="Python"> <img src="assets/icons/javascript.svg" height="40" alt="JavaScript" title="JavaScript"> <img src="assets/icons/typescript.svg" height="40" alt="TypeScript" title="TypeScript"> <img src="assets/icons/java.svg" height="40" alt="Java" title="Java"> <img src="assets/icons/c.svg" height="40" alt="C" title="C"> <img src="assets/icons/cpp.svg" height="40" alt="C++" title="C++"> <img src="assets/icons/csharp.svg" height="40" alt="C#" title="C#"> <img src="assets/icons/rust.svg" height="40" alt="Rust" title="Rust"> <img src="assets/icons/go.svg" height="40" alt="Go" title="Go"> <img src="assets/icons/php.svg" height="40" alt="PHP" title="PHP"> <img src="assets/icons/tradingview.svg" height="40" alt="Pine Script" title="Pine Script"> <img src="assets/icons/bash.svg" height="40" alt="Bash" title="Bash"> <img src="assets/icons/powershell.svg" height="40" alt="PowerShell" title="PowerShell"></td>
   </tr>
   <tr>
-    <td><b>Frontend</b></td>
+    <td><b>Web</b></td>
     <td><img src="assets/icons/react.svg" height="40" alt="React" title="React"> <img src="assets/icons/nextjs.svg" height="40" alt="Next.js" title="Next.js"> <img src="assets/icons/threejs.svg" height="40" alt="Three.js" title="Three.js"> <img src="assets/icons/webgl.svg" height="40" alt="WebGL" title="WebGL"> <img src="assets/icons/webassembly.svg" height="40" alt="WebAssembly" title="WebAssembly"> <img src="assets/icons/dotnet.svg" height="40" alt="Blazor (.NET)" title="Blazor (.NET)"> <img src="assets/icons/tailwindcss.svg" height="40" alt="Tailwind CSS" title="Tailwind CSS"> <img src="assets/icons/vite.svg" height="40" alt="Vite" title="Vite"> <img src="assets/icons/leaflet.svg" height="40" alt="Leaflet" title="Leaflet"> <img src="assets/icons/html.svg" height="40" alt="HTML" title="HTML"> <img src="assets/icons/css.svg" height="40" alt="CSS" title="CSS"></td>
   </tr>
   <tr>
-    <td><b>Backend</b></td>
-    <td><img src="assets/icons/nodejs.svg" height="40" alt="Node.js" title="Node.js"> <img src="assets/icons/expressjs.svg" height="40" alt="Express" title="Express"> <img src="assets/icons/nestjs.svg" height="40" alt="NestJS" title="NestJS"> <img src="assets/icons/flask.svg" height="40" alt="Flask" title="Flask"> <img src="assets/icons/fastapi.svg" height="40" alt="FastAPI" title="FastAPI"> <img src="assets/icons/cloudflareworkers.svg" height="40" alt="Cloudflare Workers" title="Cloudflare Workers"> <img src="assets/icons/socketdotio.svg" height="40" alt="Socket.IO" title="Socket.IO"> <img src="assets/icons/webrtc.svg" height="40" alt="WebRTC" title="WebRTC"></td>
-  </tr>
-  <tr>
-    <td><b>Databases</b></td>
-    <td><img src="assets/icons/firebase.svg" height="40" alt="Firebase" title="Firebase"> <img src="assets/icons/mysql.svg" height="40" alt="MySQL" title="MySQL"> <img src="assets/icons/sqlite.svg" height="40" alt="SQLite" title="SQLite"> <img src="assets/icons/mongodb.svg" height="40" alt="MongoDB" title="MongoDB"></td>
+    <td><b>Servers and data</b></td>
+    <td><img src="assets/icons/nodejs.svg" height="40" alt="Node.js" title="Node.js"> <img src="assets/icons/expressjs.svg" height="40" alt="Express" title="Express"> <img src="assets/icons/nestjs.svg" height="40" alt="NestJS" title="NestJS"> <img src="assets/icons/flask.svg" height="40" alt="Flask" title="Flask"> <img src="assets/icons/fastapi.svg" height="40" alt="FastAPI" title="FastAPI"> <img src="assets/icons/cloudflareworkers.svg" height="40" alt="Cloudflare Workers" title="Cloudflare Workers"> <img src="assets/icons/socketdotio.svg" height="40" alt="Socket.IO" title="Socket.IO"> <img src="assets/icons/webrtc.svg" height="40" alt="WebRTC" title="WebRTC"> <img src="assets/icons/firebase.svg" height="40" alt="Firebase" title="Firebase"> <img src="assets/icons/mysql.svg" height="40" alt="MySQL" title="MySQL"> <img src="assets/icons/sqlite.svg" height="40" alt="SQLite" title="SQLite"> <img src="assets/icons/mongodb.svg" height="40" alt="MongoDB" title="MongoDB"></td>
   </tr>
   <tr>
     <td><b>AI and data</b></td>
@@ -75,11 +74,13 @@
     <td><img src="assets/icons/git.svg" height="40" alt="Git" title="Git"> <img src="assets/icons/github.svg" height="40" alt="GitHub" title="GitHub"> <img src="assets/icons/vercel.svg" height="40" alt="Vercel" title="Vercel"> <img src="assets/icons/docker.svg" height="40" alt="Docker" title="Docker"> <img src="assets/icons/cmake.svg" height="40" alt="CMake" title="CMake"></td>
   </tr>
 </table>
+<!-- /tools -->
 
 ### Projects 🚉
 
 Designed and built by me. Each one has its own look, and they are all on [my website](https://malharshah.vercel.app).
 
+<!-- projects -->
 <table>
   <tr>
     <th align="left">Project</th>
@@ -88,100 +89,141 @@ Designed and built by me. Each one has its own look, and they are all on [my web
   </tr>
   <tr>
     <td><a href="https://github.com/malharshah04/jarvis"><b>Jarvis</b></a></td>
-    <td>A personal assistant like Iron Man's, in an Android app and a browser app. It talks in English and Hindi, works on a Windows PC from any network, and asks before anything risky. <a href="https://jarvis.shahmalhar3.workers.dev/">Open it</a></td>
+    <td>A personal assistant like the one in Iron Man, as an Android app and a browser app that share one memory. Talk to it in English or Hindi. It works on my Windows PC from any network, looks after reminders and spending, and asks before anything risky. It runs only on free services. <a href="https://jarvis.shahmalhar3.workers.dev/">Open it</a></td>
     <td>JavaScript, Python, Java, Cloudflare Workers, SQLite</td>
   </tr>
   <tr>
     <td><a href="https://github.com/malharshah04/skillex-web"><b>Skillex</b></a></td>
-    <td>Trade lessons instead of paying for them: swipe through people nearby, lock in a trade, then chat or call in the browser. <a href="https://semester-6-project-frontend.vercel.app">Open it</a></td>
-    <td>React, Express, Firebase</td>
+    <td>Trade lessons instead of paying for them. Swipe through people nearby, lock in a trade, then chat or call in the browser and review each other. <a href="https://semester-6-project-frontend.vercel.app">Open it</a></td>
+    <td>React, Express, Firebase, Socket.IO, WebRTC</td>
   </tr>
   <tr>
     <td><a href="https://github.com/malharshah04/cybersentinel-ai"><b>CyberSentinel AI</b></a></td>
-    <td>An airport X-ray for links: send one through and see what is inside. It also spots attacks in network traffic.</td>
-    <td>Next.js, NestJS, Python, scikit-learn</td>
+    <td>An airport X-ray for the internet. A link becomes a suitcase: send it through and see the padlock, the real name and anything dangerous inside. It also sorts network traffic into normal and attacks.</td>
+    <td>Next.js, NestJS, TypeScript, scikit-learn, Python</td>
   </tr>
   <tr>
     <td><a href="https://github.com/malharshah04/smart-parking-app"><b>Smart Parking</b></a></td>
-    <td>A car park seen from above: drag your car into a free bay and take the ticket. A real sensor can watch a bay.</td>
-    <td>Next.js, Firebase, ESP32</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/malharshah04/wind-turbine-blade-detection"><b>Blade Detection</b></a></td>
-    <td>Finds wind turbine blades in drone video and works out each blade's angle.</td>
-    <td>Python, YOLO, OpenCV</td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/malharshah04/student-performance-predictor"><b>Student Performance Predictor</b></a></td>
-    <td>Shade an exam answer sheet and 200 decision trees vote on the maths result.</td>
-    <td>Python, scikit-learn, JavaScript</td>
+    <td>A car park seen from above: drag your car into a free bay, choose how long you stay and take the ticket. One bay can be a real one, watched by an ESP32 sensor.</td>
+    <td>Next.js, React, TypeScript, Firebase, ESP32</td>
   </tr>
   <tr>
     <td><a href="https://github.com/malharshah04/rail-games"><b>Rail Games</b></a></td>
-    <td>Four train games behind a toy railway you can drive: two of my own, and my versions of two open-source games. <a href="https://malharshah04.github.io/rail-games/">Play</a></td>
-    <td>JavaScript, C#, C++</td>
+    <td>Four train games behind a wooden toy railway. I made the railway, the signal room and the planet puzzle; the 3D engine and the 1992 classic are my versions of open-source games. <a href="https://malharshah04.github.io/rail-games/">Open it</a></td>
+    <td>JavaScript, React, Three.js, C++</td>
   </tr>
   <tr>
     <td><a href="https://github.com/malharshah04/heist-hack-the-city"><b>Heist: Hack the City</b></a></td>
-    <td>A heist for two: one sneaks in 3D while the other hacks a made-up network from a laptop. Play with a friend or an AI partner. <a href="https://malharshah04.github.io/heist-hack-the-city/">Play</a></td>
-    <td>JavaScript, Three.js, WebRTC</td>
+    <td>A heist for two. One sneaks through a 3D building while the other hacks its made-up network from a laptop, and neither can finish alone. Play five jobs with a friend by room code, or with an AI partner. <a href="https://malharshah04.github.io/heist-hack-the-city/">Open it</a></td>
+    <td>JavaScript, Three.js, WebRTC, Vite</td>
   </tr>
   <tr>
     <td><a href="https://github.com/malharshah04/chess-kingdoms"><b>Chess Kingdoms</b></a></td>
-    <td>Conquer a map of medieval India where every battle is a chess puzzle or a short game against a ruler. Live battles with friends, one shared map for all players and a leaderboard. In English and Hindi. <a href="https://malharshah04.github.io/chess-kingdoms/">Play</a></td>
-    <td>JavaScript, Cloudflare Workers, SQLite</td>
+    <td>Conquer a map of medieval India where every battle is a chess puzzle or a short game against a ruler. Play the computer on four levels, send a friend a link for a live battle, or fight with everyone on one shared map and climb the leaderboard. In English and Hindi. <a href="https://malharshah04.github.io/chess-kingdoms/">Open it</a></td>
+    <td>JavaScript, Cloudflare Workers, WebSocket, SQLite</td>
   </tr>
   <tr>
     <td><a href="https://github.com/malharshah04/gully-cricket-online"><b>Gully Cricket Online</b></a></td>
-    <td>Street cricket in 3D, where the rules change with the place. Play the computer, or send friends a link for 1 v 1 or 2 v 2. <a href="https://malharshah04.github.io/gully-cricket-online/">Play</a></td>
+    <td>Street cricket in 3D, where the rules change with the place: a Mumbai lane, a terrace, a train platform, a stadium. Play the computer, or send a link and play friends 1 v 1 or 2 v 2. <a href="https://malharshah04.github.io/gully-cricket-online/">Open it</a></td>
     <td>JavaScript, Three.js, WebRTC</td>
   </tr>
   <tr>
     <td><a href="https://github.com/malharshah04/mumbai-local-tycoon"><b>Mumbai Local Tycoon</b></a></td>
-    <td>Run four of Mumbai's local train lines in 3D, then drive, guard and repair them yourself. In English, Hindi and Marathi. <a href="https://malharshah04.github.io/mumbai-local-tycoon/">Play</a></td>
-    <td>JavaScript, Three.js, Cloudflare Workers</td>
+    <td>Run four of Mumbai's local train lines in 3D: timetables, signals, rush-hour crowds and the monsoon. Then do the jobs yourself, from driving and guarding to repairing the track at night. In English, Hindi and Marathi. <a href="https://malharshah04.github.io/mumbai-local-tycoon/">Open it</a></td>
+    <td>JavaScript, Three.js, Cloudflare Workers, SQLite</td>
   </tr>
   <tr>
     <td><a href="https://github.com/malharshah04/city-twin"><b>City Twin</b></a></td>
-    <td>The real Mumbai in 3D with its traffic, from Churchgate to Virar. Close roads, draw metro lines, or fix the jams on a budget. In English and Hindi. <a href="https://malharshah04.github.io/city-twin/">Play</a></td>
-    <td>JavaScript, Three.js, Python</td>
+    <td>The real Mumbai in 3D, from Churchgate to Virar, with its traffic. Close a road, draw a metro line, start the monsoon or clear the way for an ambulance, then see what it does to the whole city. Eight levels, in English and Hindi. <a href="https://malharshah04.github.io/city-twin/">Open it</a></td>
+    <td>JavaScript, Three.js, Python, Overture Maps</td>
   </tr>
   <tr>
     <td><a href="https://github.com/malharshah04/rang-photo-studio"><b>Rang Photo Studio</b></a></td>
-    <td>A photo editor that is also a game: layers, brushes, AI that stays on your device, and 30 levels that each teach a tool. In English and Hindi. <a href="https://malharshah04.github.io/rang-photo-studio/">Open it</a></td>
+    <td>A photo editor that is also a game. Layers, masks, brushes and 28 looks, AI that works on your own device, and 30 levels that each teach a new tool. Duel a friend by link or race the AI. The picture engine is Rust, running in the browser. In English and Hindi. <a href="https://malharshah04.github.io/rang-photo-studio/">Open it</a></td>
     <td>Rust, WebAssembly, JavaScript, Cloudflare Workers</td>
   </tr>
   <tr>
     <td><a href="https://github.com/malharshah04/cube-coach"><b>Cube Coach</b></a></td>
-    <td>Learn, solve, race and design puzzle cubes in 3D. It explains every step, and it can solve the cube in your hand. In English and Hindi. <a href="https://malharshah04.github.io/cube-coach/">Play</a></td>
-    <td>C#, Blazor WebAssembly, Cloudflare Workers</td>
+    <td>Learn, solve, race and design puzzle cubes in 3D. Paint or scan the cube in your hand and it shows a short solution, or explains every step. Thirty levels, a temple of locked doors and races against friends, in English and Hindi. <a href="https://malharshah04.github.io/cube-coach/">Open it</a></td>
+    <td>C#, Blazor WebAssembly, WebGL, Cloudflare Workers</td>
   </tr>
   <tr>
     <td><a href="https://github.com/malharshah04/taal-studio"><b>Taal Studio</b></a></td>
-    <td>Make full songs with Indian and western instruments, all synthesised in code. With ragas, an AI partner, a rhythm game and jamming by link. In English and Hindi. <a href="https://malharshah04.github.io/taal-studio/">Play</a></td>
-    <td>Go, WebAssembly, Cloudflare Workers</td>
+    <td>Make full songs in the browser with tabla, sitar, bansuri, drums and synths. Every sound is made by a Go program while you listen. Write beats and tunes in a raga, let an AI partner answer you, play a rhythm game, or jam with a friend by link. In English and Hindi. <a href="https://malharshah04.github.io/taal-studio/">Open it</a></td>
+    <td>Go, WebAssembly, Web Audio, Cloudflare Workers</td>
   </tr>
   <tr>
     <td><a href="https://github.com/malharshah04/orbit-lab"><b>Orbit Lab</b></a></td>
-    <td>Build rockets and fly them to the Moon, Mars and Saturn in 3D, with docking, rovers, an autopilot and flights for two. In English and Hindi. <a href="https://malharshah04.github.io/orbit-lab/">Play</a></td>
+    <td>Build a rocket part by part, launch it and fly to the Moon, Mars and Saturn in 3D. The flight physics and the autopilot are C++ running in the browser. Dock in orbit, drive a rover, land a booster, or share a flight with a friend by link. In English and Hindi. <a href="https://malharshah04.github.io/orbit-lab/">Open it</a></td>
     <td>C++, WebAssembly, WebGL, Cloudflare Workers</td>
   </tr>
   <tr>
     <td><a href="https://github.com/malharshah04/store-management-python"><b>Store Management</b></a></td>
-    <td>A shop counter in the browser: products ride the belt past the scanner while the bill prints.</td>
+    <td>A shop counter in the browser. Press a product and it rides the belt past the scanner while the bill prints. Managers look after stock, bills and staff.</td>
     <td>Python, SQLite, JavaScript</td>
   </tr>
   <tr>
-    <td><a href="https://github.com/malharshah04/library-management-c"><b>Library in C</b></a></td>
-    <td>A library built from data structures. The C code runs in the browser and you watch every step.</td>
-    <td>C, WebAssembly</td>
+    <td><a href="https://github.com/malharshah04/wind-turbine-blade-detection"><b>Blade Detection</b></a></td>
+    <td>Finds wind turbine blades in drone video and works out the angle of each one.</td>
+    <td>Python, YOLO</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/malharshah04/licence-plate-detection"><b>Licence Plates</b></a></td>
+    <td>The page is the back of a car. A video plays in the rear window while the program reads every Indian number plate in it, then hangs them on a wall sorted by state.</td>
+    <td>Python, OpenCV, Tesseract, Flask</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/malharshah04/student-performance-predictor"><b>Student Predictor</b></a></td>
+    <td>Shade an exam answer sheet and 200 decision trees vote on the maths result. Every empty bubble shows what it would change, and you can test the model on real students.</td>
+    <td>Python, scikit-learn, pandas, JavaScript</td>
   </tr>
   <tr>
     <td><a href="https://github.com/malharshah04/smart-parking-hardware"><b>Parking Board</b></a></td>
-    <td>A circuit board that watches four parking bays, with a page that runs its real code.</td>
-    <td>KiCad, Arduino, C++</td>
+    <td>A board that watches four parking bays with distance sensors, lights and a small screen. The page runs its real code on a simulated board, so you can drag cars in and watch.</td>
+    <td>KiCad, Arduino, C++, JavaScript</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/malharshah04/library-management-c"><b>Library in C</b></a></td>
+    <td>A library where the furniture is data structures: a shelf that sorts itself, 53 hash table drawers and rooms joined as a graph. The C code runs in the browser and you watch every step.</td>
+    <td>C, WebAssembly, Data structures</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/malharshah04/car-rental-management-java"><b>Car Rental Desk</b></a></td>
+    <td>A Java desktop app that works like the board behind a rental desk. Every car is a key on a hook. Hand one over and a slip hangs there, turning red when the car is late.</td>
+    <td>Java, Swing, MySQL</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/malharshah04/7folds"><b>Sevenfolds</b></a></td>
+    <td>A new design for a Mumbai property company's website, with enquiries saved to Firebase.</td>
+    <td>JavaScript, Firebase</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/malharshah04/college-fest-website"><b>College Fest</b></a></td>
+    <td>Three one-page event websites: a neon wall you switch on with a cord, sand you brush off a dinosaur, and a landscape where you drag the sun.</td>
+    <td>HTML, CSS, JavaScript</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/malharshah04/taxi-booking-website"><b>Taxi Booking</b></a></td>
+    <td>Pick two places on a map of Mumbai and a taxi drives between them while the meter runs. Then choose your car by its patterned ceiling and book it.</td>
+    <td>HTML, CSS, JavaScript, PHP</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/malharshah04/car-rental-website-php"><b>Car Rental Web</b></a></td>
+    <td>Rent a car from a parking tower: tap one and the lift drives it out to you. Drag across free days, turn the key to pay, and the desk approves it.</td>
+    <td>PHP, MySQL, JavaScript</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/malharshah04/travel-management-java"><b>Travel Agency</b></a></td>
+    <td>A Java desktop app that looks out of a train window at eight drawn places in India. Pick a ticket or a hotel, and every booking becomes a stamp in your passport.</td>
+    <td>Java, Swing, MySQL</td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/malharshah04/cisco-networking-project"><b>Cisco Networks</b></a></td>
+    <td>Packet Tracer designs for connected college campuses, with scripts that capture and study traffic.</td>
+    <td>Cisco Packet Tracer, Python</td>
   </tr>
 </table>
+<!-- /projects -->
 
 ### My GitHub 📊
 
