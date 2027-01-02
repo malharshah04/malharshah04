@@ -148,6 +148,11 @@ Designed and built by me. Each one has its own look, and they are all on [my web
     <td>Go, WebAssembly, Cloudflare Workers</td>
   </tr>
   <tr>
+    <td><a href="https://github.com/malharshah04/orbit-lab"><b>Orbit Lab</b></a></td>
+    <td>Build rockets and fly them to the Moon, Mars and Saturn in 3D, with docking, rovers, an autopilot and flights for two. In English and Hindi. <a href="https://malharshah04.github.io/orbit-lab/">Play</a></td>
+    <td>C++, WebAssembly, WebGL, Cloudflare Workers</td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/malharshah04/store-management-python"><b>Store Management</b></a></td>
     <td>A shop counter in the browser: products ride the belt past the scanner while the bill prints.</td>
     <td>Python, SQLite, JavaScript</td>
