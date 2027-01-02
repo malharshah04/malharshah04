@@ -112,8 +112,8 @@ Designed and built by me. Each one has its own look, and they are all on [my web
   </tr>
   <tr>
     <td><a href="https://github.com/malharshah04/chess-kingdoms"><b>Chess Kingdoms</b></a></td>
-    <td>Conquer a map of medieval India where every battle is a chess puzzle or a short game against a ruler. In English and Hindi. <a href="https://malharshah04.github.io/chess-kingdoms/">Play</a></td>
-    <td>JavaScript, HTML, CSS</td>
+    <td>Conquer a map of medieval India where every battle is a chess puzzle or a short game against a ruler. Live battles with friends, one shared map for all players and a leaderboard. In English and Hindi. <a href="https://malharshah04.github.io/chess-kingdoms/">Play</a></td>
+    <td>JavaScript, Cloudflare Workers, SQLite</td>
   </tr>
   <tr>
     <td><a href="https://github.com/malharshah04/gully-cricket-online"><b>Gully Cricket Online</b></a></td>
