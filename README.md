@@ -1,5 +1,7 @@
 <a href="https://malharshah.vercel.app"><img src="assets/banner.svg" width="100%" alt="Malhar Shah. Software, code and design. A metro map whose stations are my projects."></a>
 
+<p align="center"><img src="assets/malhar.png" width="180" alt="Malhar Shah, with curly black hair and glasses"></p>
+
 <h1 align="center">Hi 👋, I'm Malhar Shah</h1>
 <h3 align="center">I build web apps, computer vision projects and hardware from Mumbai, India</h3>
 
