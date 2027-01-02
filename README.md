@@ -1,4 +1,4 @@
-<a href="https://malharshah.vercel.app"><img src="assets/banner.svg" width="100%" alt="Malhar Shah. Software, code and design. A metro map of my projects, with a train that stops at each one. Opens my website."></a>
+<a href="https://malharshah.vercel.app"><img src="assets/banner.svg" width="100%" alt="Malhar Shah. Software, code and design. A metro map of my projects, with a train that stops at each one and shows its picture. Opens my website."></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/malhar-dark.webp"><img align="right" src="assets/malhar-light.webp" width="210" alt="Malhar Shah, with curly black hair and glasses"></picture>
 
@@ -10,15 +10,19 @@
 
 <img align="right" width="400" src="assets/code.svg" alt="Animated code about what I build">
 
-- 🤖 My biggest project is [Jarvis](https://github.com/malharshah04/jarvis), an assistant that talks and works on my PC
+- 🤖 [**Jarvis**](https://github.com/malharshah04/jarvis) is my own assistant: it talks in English and Hindi, and works on my PC from any network
 
-- 🛠️ I also built [Skillex](https://github.com/malharshah04/skillex-web), [Rail Games](https://github.com/malharshah04/rail-games) and [City Twin](https://github.com/malharshah04/city-twin)
+- 🔁 On [**Skillex**](https://github.com/malharshah04/skillex-web), you pay for a lesson with a lesson
+
+- 🚉 [**Rail Games**](https://github.com/malharshah04/rail-games) hides four train games behind a toy railway, and [**City Twin**](https://github.com/malharshah04/city-twin) lets you close a Mumbai road and watch the jam
+
+- 👁️ My code reads **number plates** and measures **turbine blades** from drone video
+
+- 🔌 My [**parking board**](https://github.com/malharshah04/smart-parking-hardware) watches four bays, so you know where to park before you arrive
+
+- ♟️ State-level **chess** winner, so I like thinking a few moves ahead
 
 - 💬 Ask me about **React, Next.js, Firebase and Python**
-
-- 👁️ I teach computers to read **number plates and drone video**
-
-- 🔌 I also design **circuits and sensors**, like my [parking monitor](https://github.com/malharshah04/smart-parking-hardware)
 
 - 🎓 **Dwarkadas J. Sanghvi College of Engineering**, Mumbai
 
