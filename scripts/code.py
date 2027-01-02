@@ -21,11 +21,11 @@ assert max(lengths) <= 42, "A line is too long for the box"
 
 path = Path(__file__).parent.parent / "assets/code.svg"
 top = path.read_text(encoding="utf-8").split('<g font-family="Consolas', 1)[0]  # the window with its title
-gap = 224 / (len(rows) - 1)
+gap = 206 / (len(rows) - 1)
 total = sum(lengths) + PAUSE * len(rows)
 out, typed = [], 0
 for i, row in enumerate(rows):
-    y = 72 + gap * i
+    y = 70 + gap * i
     start, end = ((typed + PAUSE) / total * TYPED, (typed + PAUSE + lengths[i]) / total * TYPED)
     typed += PAUSE + lengths[i]
     spans = "".join(f'<tspan fill="{colour}">{escape(text, quote=False)}</tspan>' for text, colour in row)
